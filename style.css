@@ -25,6 +25,7 @@ body {
   max-width: 418px;
   margin-left: auto;
   margin-right: auto;
+  margin: 124px auto 0 auto;
   font-family: 'Lato', serif;
   font-size: 16px;
   display: flex;
@@ -79,10 +80,6 @@ section {
 }
 
 @media (min-width: 640px) {
-  body {
-    margin: 124px auto;
-  }
-
   .container {
     border-radius: 16px;
     overflow: hidden;
